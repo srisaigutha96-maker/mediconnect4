@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Production
+build/
+dist/
+
+# Logs
+logs/
+*.log
+
+# Test Scripts (temporary diagnostic scripts)
+backend/checkScheduleData.js
+backend/createTestSchedule.js
+backend/clearTestSchedule.js
+backend/checkCurrentSlots.js
+backend/checkPriyaSingh.js
+backend/fixAllDoctorPatientRelationships.js
+backend/fixDoctorPatientRelationships.js
+backend/testRegistrationDB.js
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Misc
+.cache/
